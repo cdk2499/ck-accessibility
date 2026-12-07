@@ -174,6 +174,10 @@ const NAV_LINKS = [
 
 const CREDENTIALS = [
   {
+    name: "CPACC Certified",
+    note: "IAAP Certified Professional in Accessibility Core Competencies",
+  },
+  {
     name: "DHS Section 508 Certified",
     note: "Department of Homeland Security Section 508 accessibility certification",
   },
@@ -817,9 +821,9 @@ export default function App() {
                   chains without losing design integrity.
                 </p>
                 <p className="about-copy">
-                  Our principal holds DHS Section 508 certification with hands-on experience
-                  authoring VPATs and guiding teams through public-sector accessibility audits,
-                  remediation, and procurement review.
+                  Our principal holds IAAP CPACC and DHS Section 508 certifications, with hands-on
+                  experience authoring VPATs and guiding teams through public-sector accessibility
+                  audits, remediation, and procurement review.
                 </p>
               </div>
 
