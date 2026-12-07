@@ -174,24 +174,20 @@ const NAV_LINKS = [
 
 const CREDENTIALS = [
   {
-    name: "CPACC Certified",
-    note: "IAAP Certified Professional in Accessibility Core Competencies",
+    name: "DHS Section 508 Certified",
+    note: "Department of Homeland Security Section 508 accessibility certification",
   },
   {
     name: "WCAG 2.2 AA",
     note: "Engineered to the recognized public-sector conformance standard",
   },
   {
-    name: "GSA Schedule Eligible",
-    note: "Structured for streamlined federal procurement review",
+    name: "VPAT 2.5 Authoring",
+    note: "Hands-on Accessibility Conformance Reports built for procurement review",
   },
   {
-    name: "NYC MWBE",
-    note: "Certified New York City small business for set-aside contracts",
-  },
-  {
-    name: "SOC 2 Ready",
-    note: "Disciplined governance and documentation across agency engagements",
+    name: "ADA Title II & Section 508",
+    note: "Audits and remediation aligned with federal, state, and municipal mandates",
   },
 ];
 
@@ -218,7 +214,7 @@ const SHOWCASE_CARDS = [
     id: "showcase-strategy",
     serviceId: "strategy",
     eyebrow: "Digital Strategy & Team Training",
-    title: "GSA-aligned modernization roadmaps and hands-on WCAG 2.2 workshops",
+    title: "Public-sector modernization roadmaps and hands-on WCAG 2.2 workshops",
     image: `${process.env.PUBLIC_URL}/images/nyc-studio-showcase.jpg`,
     alt: "Sunlit New York City studio concrete table with a silver laptop, matte black ceramic cup, embossed specification cards, and drafting pen overlooking industrial loft windows",
     wide: false,
@@ -261,9 +257,9 @@ const SERVICES = [
     index: "03",
     title: "Digital Strategy",
     description:
-      "Technology roadmaps aligned with GSA schedules, IT modernization initiatives, and OMB policy directives, executable by your existing team.",
+      "Technology roadmaps aligned with public-sector procurement standards, IT modernization initiatives, and OMB policy directives, executable by your existing team.",
     deliverables: [
-      "GSA schedule & procurement alignment",
+      "Public-sector procurement & compliance alignment",
       "IT modernization & OMB policy roadmapping",
       "Agency-wide accessibility governance",
     ],
@@ -821,14 +817,14 @@ export default function App() {
                   chains without losing design integrity.
                 </p>
                 <p className="about-copy">
-                  Our principal holds certifications in accessibility (CPACC) and has served as a
-                  technical advisor on OMB equity initiatives. We are a certified small business
-                  eligible for set-aside contracts.
+                  Our principal holds DHS Section 508 certification with hands-on experience
+                  authoring VPATs and guiding teams through public-sector accessibility audits,
+                  remediation, and procurement review.
                 </p>
               </div>
 
               <div className="credentials-card">
-                <h3 className="credentials-card-title">Qualifications &amp; Eligibility</h3>
+                <h3 className="credentials-card-title">Credentials &amp; Standards</h3>
                 {/* eslint-disable-next-line jsx-a11y/no-redundant-roles */}
                 <ul className="credentials-list" role="list">
                   {CREDENTIALS.map((cred) => (
