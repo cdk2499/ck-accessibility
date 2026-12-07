@@ -178,8 +178,8 @@ const CREDENTIALS = [
     note: "IAAP Certified Professional in Accessibility Core Competencies",
   },
   {
-    name: "WCAG 2.2 AAA",
-    note: "Engineered to the highest public-sector conformance standard",
+    name: "WCAG 2.2 AA",
+    note: "Engineered to the recognized public-sector conformance standard",
   },
   {
     name: "GSA Schedule Eligible",
